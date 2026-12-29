@@ -9,6 +9,7 @@ Digiloovtöö juhend ja hindamisjuhend peavad olema omavahel kooskõlas:
 - juhend kirjeldab, mida ja kuidas teha
 - hindamisjuhend kirjeldab, mille alusel tööd hinnatakse
 
-# Digiloovtöö juhend
-Siia saab linkida digiloovtöö juhendi:
-Digiloovtöö juhend asub [siin](siia lisa url].
+
+[Projekti õpilase juhend ja ajakava](../WIKI/README.md)
+
+[Projekti hindamisjuhend](./hindamisjuhend.md)
