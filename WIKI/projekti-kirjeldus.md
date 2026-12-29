@@ -1,5 +1,7 @@
 # Projekti lähteülesanne: Minu õpikeskkonnad
 
+Teie olete 8. klassi projektirühm. Lahenduse sihtkasutajad on 5.–6. klassi õpilased.
+
 ## Väljakutse
 
 5.–6. klassi õpilane kasutab koolitöös mitut digikeskkonda. Kuidas kavandada üks lihtne koht, mis aitab tal õiged õppimise lingid üles leida ning koolitöid ja tähtaegu meeles pidada?
@@ -17,7 +19,7 @@ Tehnoloogilise lahenduse kavandamisel tuleb kõigepealt mõista probleemi ja kas
 ## Rühma ülesanne
 
 1. Moodustage 2–3-liikmeline rühm ning leppige kokku rollid ja töökorraldus.
-2. Valige informaatika ning vähemalt kaks muud õppeainet. Leidke igaühe jaoks sobiv RÕK-i õpitulemus ja leppige aineõpetajaga kokku, millise tööosaga seda näitate.
+2. Tutvuge informaatika, matemaatika ja eesti keele [õpitulemuste ja hindamistõenditega](./hindamine-ja-opitulemused.md). Pange paika, millise tööosaga iga tulemust näitate.
 3. Uurige 5.–6. klassi õpilaste vajadusi. Kasutage õpetaja loal küsitlust, intervjuud või vaatlust.
 4. Sõnastage probleem ja uurimistulemustele toetuvad kasutajavajadused.
 5. Looge vähemalt kaks enda persoonat ning kirjeldage, kuidas nad lahendust kasutaksid.

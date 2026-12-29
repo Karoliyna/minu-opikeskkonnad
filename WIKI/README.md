@@ -1,13 +1,13 @@
 # Õpilase Wiki: Minu õpikeskkonnad
 
 
-See Wiki juhendab teid loovtöö projektis **„Minu õpikeskkonnad“**. Teie rühm uurib 5.–6. klassi õpilaste vajadusi ning kavandab rakenduse või klikitava prototüübi, mis koondab õppimiseks vajalikud digikeskkonnad ja toetab koolitööde planeerimist.
+See Wiki juhendab teid loovtöö projektis **„Minu õpikeskkonnad“**. Teie 8. klassi rühm uurib 5.–6. klassi õpilaste vajadusi ning kavandab rakenduse või klikitava prototüübi, mis koondab õppimiseks vajalikud digikeskkonnad ja toetab koolitööde planeerimist.
 
 
 ## Töö tulemus
 
 
-Rühm esitab uurimistulemustele tugineva prototüübi, projekti dokumentatsiooni ja esitluse. Projekt peab seostama informaatika ning vähemalt kahe muu õppeaine RÕK-i õpitulemustega. Täpne õpitulemuse sõnastus ja hindamise tõendid tuleb õpetajatega kokku leppida.
+Rühm esitab uurimistulemustele tugineva prototüübi, projekti dokumentatsiooni ja esitluse. Projekt lõimib informaatikat, matemaatikat ja eesti keelt. Vaadake koos õpetajatega üle kolme aine õpitulemused ja nende tõendid.
 
 
 ## Alusta siit
@@ -17,8 +17,8 @@ Rühm esitab uurimistulemustele tugineva prototüübi, projekti dokumentatsiooni
 2. Vaata [näidispersoonat ja persoonamalli](./persoonad.md). Näidis aitab töövõtet mõista; teie loote oma uurimistulemuste põhjal vähemalt kaks persoonat.
 3. Koosta [kasutajauuringu plaan](./kasutajauuring.md) ja kasuta tulemusi vajaduste sõnastamiseks.
 4. Kirjuta persoonade põhjal [kasutusstsenaariumid](./stsenaariumid.md).
-5. Koosta [õpitulemuste ja hindamise tabel](./hindamine-ja-opitulemused.md).
-6. Järgi [kahenädalast ajakava](./ajakava-sprindid.md) ning jaga tööd [GitHubi backlogi](./planeeritavad-issued.md) ja Kanban-tahvli abil.
+5. Vaata [õpitulemuste ja hindamise tabelit](./hindamine-ja-opitulemused.md).
+6. Järgi [kahenädalast ajakava](./ajakava-sprindid.md) ning jaga tööd [stardiülesannete](./planeeritavad-issued.md) ja Kanban-tahvli abil.
 
 
 ## Etapid ja vahe-eesmärgid
@@ -34,7 +34,7 @@ Rühm esitab uurimistulemustele tugineva prototüübi, projekti dokumentatsiooni
 | 6. Esitlus | 11–12 | Valmis prototüüp, esitlused, õpitulemuste tõendid ja refleksioon |
 
 
-Õpetaja määrab kursuse algusaja põhjal iga etapi täpse kalendritähtaja. Iga kahe nädala lõpus esitage vahe-eesmärk ja vaadake koos õpetajaga järgmine etapp üle.
+Õpetaja määrab kursuse algusaja põhjal iga etapi täpse kalendritähtaja. Iga sprindi lõpus näidake vahetulemust ja leppige kokku järgmine samm.
 
 
 ## Projekti dokumendid
@@ -46,7 +46,7 @@ Rühm esitab uurimistulemustele tugineva prototüübi, projekti dokumentatsiooni
 - [Kasutusstsenaariumid](./stsenaariumid.md)
 - [Õppeainete õpitulemused ja hindamine](./hindamine-ja-opitulemused.md)
 - [Kahenädalane ajakava](./ajakava-sprindid.md)
-- [GitHubi backlogi ülesannete loend](./planeeritavad-issued.md)
+- [Kanbani stardiülesanded](./planeeritavad-issued.md)
 - [GitHubi töökorraldus](./githubi-tootamise-juhend.md)
 - [Prototüübi kasutajakatse tööleht](./prototüübi-testimine-ja-tööjaotus.md)
 
@@ -65,4 +65,3 @@ Näidis on lähtepunkt, mitte valmis vastus. Ärge kopeerige näidispersoonat en
 - Ärge koguge nimesid, paroole, kasutajatunnuseid ega muud tarbetut isikuinfot.
 - Esitage tulemused kokkuvõtlikult ja nimedeta.
 - Kui õpilane ei soovi osaleda, ärge survestage teda.
-

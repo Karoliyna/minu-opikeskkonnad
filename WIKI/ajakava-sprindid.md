@@ -1,18 +1,18 @@
 # Kahenädalased etapid ja vahe-eesmärgid
 
-Iga etapp kestab ligikaudu kaks nädalat ning lõpeb konkreetse vahetulemuse üleandmisega. Õpetaja määrab täpsed kuupäevad rühma kursuse alguse järgi. GitHubi Milestone’ide due date’id täidetakse siis, kui kalender on teada.
+Iga etapp kestab ligikaudu kaks nädalat ning lõpeb konkreetse vahetulemuse näitamisega. Leppige siis kokku järgmine samm ja lisage selle jaoks vajalikud ülesanded Kanbani tahvlile. Õpetaja määrab täpsed kuupäevad rühma kursuse alguse järgi. GitHubi Milestone’ide due date’id täidetakse siis, kui kalender on teada.
 
 ## Etapp 1 – Käivitamine ja eesmärk (nädalad 1–2)
 
 - **Eesmärk:** mõista lähteülesannet, rühma rolli ja kolme aine lõimingut.
-- **Ülesanded:** rühma kokkulepe; probleemi sõnastamine; sihtrühma ja algse kasutajaeesmärgi määramine; informaatika ning kahe teise aine õpitulemuste otsimine.
-- **Vahe-eesmärk:** projekti ühe lehe kirjeldus, rollide jaotus ning õpitulemuste tabeli mustand.
+- **Ülesanded:** rühma kokkulepe; probleemi sõnastamine; sihtrühma ja algse kasutajaeesmärgi määramine; kolme aine õpitulemuste ja hindamistõendite ülevaatamine.
+- **Vahe-eesmärk:** projekti ühe lehe kirjeldus, rollide jaotus ning plaan kolme aine tõendite kogumiseks.
 - **Ülevaatusküsimus:** kas probleem on kasutaja vaatenurgast selge ja kõik kolm õppeainet annavad hinnatava panuse?
 
 ## Etapp 2 – Uurimine ja vajadused (nädalad 3–4)
 
 - **Eesmärk:** koguda sihtrühma kohta piisavalt infot disainiotsuste tegemiseks.
-- **Ülesanded:** uuringuplaan, õpetaja luba, küsimuste katsetamine, küsitlus/intervjuu/vaatlus, vastuste kokkuvõte, vajaduste ja piirangute sõnastamine.
+- **Ülesanded:** uuringuplaan, õpetaja luba, küsimuste katsetamine, küsitlus/intervjuu/vaatlus, sageduste ja suhteliste sageduste tabel, andmetele tuginev järeldus, vajaduste ja piirangute sõnastamine.
 - **Vahe-eesmärk:** nimedeta tulemused, vähemalt kolm kasutajavajadust ja märge selle kohta, mida andmed ei tõesta.
 - **Ülevaatusküsimus:** kas väited põhinevad andmetel või on selgelt märgitud oletusena?
 

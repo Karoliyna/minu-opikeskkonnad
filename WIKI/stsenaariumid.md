@@ -16,6 +16,19 @@ Stsenaarium kirjeldab kasutaja eesmärki ja samme, mida ta võiks lahendus kasut
 
 See on näide, mitte kasutajauuringu tulemus. Teie loote oma persoonade põhjal vähemalt kolm stsenaariumi.
 
+## Näidis: kontseptuaalne mudel
+
+```mermaid
+flowchart TD
+    O["Õpilane"] -->|valib| A["Õppeaine"]
+    A -->|sisaldab linki| D["Digikeskkond"]
+    O -->|jälgib| K["Koolitöö"]
+    K -->|kuulub| A
+    K -->|võib sisaldada| T["Tähtaeg"]
+```
+
+Kasutage mudelit lähtepunktina. Pärast kasutajauuringut otsustage, milliseid seoseid teie prototüüp peab toetama. Põhjendage vähemalt üht valikut uuringu põhjal.
+
 ## Stsenaariumi mall
 
 - **Persoona:**
