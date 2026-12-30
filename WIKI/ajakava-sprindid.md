@@ -1,6 +1,6 @@
 # Kahenädalased etapid ja vahe-eesmärgid
 
-Iga etapp kestab ligikaudu kaks nädalat ning lõpeb konkreetse vahetulemuse näitamisega. Leppige siis kokku järgmine samm ja lisage selle jaoks vajalikud ülesanded Kanbani tahvlile. Õpetaja määrab täpsed kuupäevad rühma kursuse alguse järgi. GitHubi Milestone’ide due date’id täidetakse siis, kui kalender on teada.
+Iga etapp kestab ligikaudu kaks nädalat ning lõpeb konkreetse vahetulemuse näitamisega. Leppige siis kokku järgmine samm ja lisage selle jaoks vajalikud ülesanded Kanbani tahvlile. Vaadake allpool [näidiskalendrit](#kalendritähtajad). Õpetaja kohandab kuupäevad kooli ajakava järgi.
 
 ## Etapp 1 – Käivitamine ja eesmärk (nädalad 1–2)
 
@@ -46,4 +46,15 @@ Iga etapp kestab ligikaudu kaks nädalat ning lõpeb konkreetse vahetulemuse nä
 
 ## Kalendritähtajad
 
-Kursuse juhendaja lisab iga etapi lõpu täpse kuupäeva Milestone’i. Rühm kannab sama kuupäeva vastavatele Issue’itele ja hoiab Kanban-tahvli ajakohasena.
+Allpool on **näidis**, mis algab 1. veebruaril 2027. Vahetulemust näidake sprindi viimasel tööpäeval või õpetajaga kokkulepitud ajal.
+
+| Sprint | Näidisperiood | Näidistähtaeg |
+|---|---|---|
+| 1. Käivitamine ja eesmärk | 01.–12.02.2027 | 12.02.2027 |
+| 2. Uurimine ja vajadused | 15.–26.02.2027 | 26.02.2027 |
+| 3. Persoonad ja stsenaariumid | 01.–12.03.2027 | 12.03.2027 |
+| 4. Kavandamine ja esimene prototüüp | 15.–26.03.2027 | 25.03.2027 |
+| 5. Katsetamine ja parandused | 29.03.–09.04.2027 | 09.04.2027 |
+| 6. Esitlus ja refleksioon | 12.–23.04.2027 | 23.04.2027 |
+
+**Õpetajale.** Muutke enne projekti algust tabelis perioodid ja tähtajad oma kooli tunniplaani, vaheaegade ning loovtöö kaitsmise kuupäeva järgi. Lisage kokkulepitud lõpptähtajad ka vastavatesse GitHubi verstapostidesse (Milestones). Õpilased lähtuvad neist Kanbani kaartide tähtaegade määramisel.
