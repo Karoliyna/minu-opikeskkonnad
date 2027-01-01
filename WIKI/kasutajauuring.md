@@ -42,4 +42,19 @@ Kirjutage siia ainult tegelikud, nimedeta tulemused.
 - **Kasutajavajadused, mis tulemustest järelduvad:**
 - **Mida tuleb prototüübiga veel kontrollida:**
 
+### Sagedustabel
+
+Valige üks valikvastustega küsimus ja loendage vastused. Suhtelise sageduse saate, kui jagate sageduse vastajate arvuga ja korrutate tulemuse sajaga.
+
+**Küsimus:**
+
+| Vastusevariant | Sagedus | Suhteline sagedus (%) |
+|---|---:|---:|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+| **Kokku** |  | 100 |
+
+**Järeldus tabeli põhjal:**
+
 Eristage **vaatlust** (mida inimene ütles/tegi), **järeldust** (mida sellest arvate) ja **otsust** (mida prototüübis muudate). Ärge kirjutage oletust faktina.
