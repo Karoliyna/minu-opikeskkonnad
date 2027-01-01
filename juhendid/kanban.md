@@ -1,3 +1,5 @@
+# Kanban, sprindid ja tähtajad GitHubis
+
 Selles juhendis selgitatakse, kuidas kasutada GitHubi digiloovtöö ülesannete, tööetappide ja edenemise jälgimiseks.
 
 GitHubis saab projektitöö korraldamiseks kasutada:
@@ -15,6 +17,7 @@ GitHubis saab selleks kasutada **Projects** vaadet.
 
 Lihtne töövoog on:
 - **Plaanis**
+- **Valmis alustamiseks**
 - **Töös**
 - **Tagasisidestamisel**
 - **Valmis**
@@ -26,7 +29,7 @@ See aitab näha:
 
 GitHubi Kanban vaates saate planeerida ka järgmise sprindi ehk tööetapi ülesanded. Selle jaoks tõstke **Plaanis** tulbast ülesanded **Töös** tulpa. Nii on teil sprindi ülesanded kogu aeg silme ees.
 
-## 3. Kuidas luua ülesandeid
+## 2. Kuidas luua ülesandeid
 
 Ülesannete loomiseks kasutatakse GitHubis **Issues** vaadet.
 
@@ -40,11 +43,12 @@ GitHubi Kanban vaates saate planeerida ka järgmise sprindi ehk tööetapi üles
 6. Vajadusel seo ülesanne tähtaegadega või projektiga.
 
 Kui repositooriumis on loodud issue template’id, pakub GitHub need uue issue loomisel automaatselt välja.
-## 4. Kuidas luua Kanban-tahvel
+
+## 3. Kuidas luua Kanban-tahvel
 
 Kanban-vaate jaoks sobib GitHubis kõige paremini **Board** tüüpi projekt. Projektitahvli saab luua kahel viisil: kas täiesti uuena või valmis malli abil.
 
-### 4.1 Projekti loomine nullist
+### 3.1 Projekti loomine nullist
 
 1. Ava repositoorium või organisatsioon.
 2. Ava sakk **Projects**.
@@ -60,7 +64,7 @@ Kanban-vaate jaoks sobib GitHubis kõige paremini **Board** tüüpi projekt. Pro
 6. Loo vajalikud veerud või kasuta olemasolevat jaotust.
 7. Alusta tahvli täitmist.
 
-### 4.2 Projekti loomine valmis malli abil
+### 3.2 Projekti loomine valmis malli abil
 
 Kui sa ei soovi projektitahvlit ise nullist seadistada, võid kasutada valmis malli.
 
@@ -88,7 +92,7 @@ Kui sa ei soovi projektitahvlit ise nullist seadistada, võid kasutada valmis ma
 
 Pärast loomist saad hakata lisama ülesandeid ning liigutama neid veergude vahel vastavalt töö edenemisele.
 
-## 5. Kuidas kasutada tähtaegu sprindina
+## 4. Kuidas kasutada tähtaegu sprindina
 
 Tähtaegu saab kasutada issue’de rühmitamiseks ja tööetappide jälgimiseks.
 
@@ -102,11 +106,13 @@ Tähtaegu saab kasutada issue’de rühmitamiseks ja tööetappide jälgimiseks.
 6. Seo sobivad issue’d vastava tähtajaga.
 
 Näiteks:
-- **Sprint 1 – analüüs**
-- **Sprint 2 – kavandamine**
-- **Sprint 3 – teostus**
+- **Etapp 1 – Käivitamine ja eesmärk**
+- **Etapp 2 – Kasutajate uurimine**
+- **Etapp 3 – Persoonad ja stsenaariumid**
 
-## 6. Soovituslik tööjärjekord
+Kõik kuus etappi leiad [sprintide ajakavast](../WIKI/ajakava-sprindid.md).
+
+## 5. Soovituslik tööjärjekord
 
 1. Loo või ava digiloovtöö repositoorium.
 2. Täida fail `projekti-kirjeldus.md`.
@@ -116,7 +122,7 @@ Näiteks:
 6. Jaga töö tähtaegadeks või sprintideks.
 7. Liiguta ülesandeid vastavalt töö edenemisele.
 
-## 7. Soovitused
+## 6. Soovitused
 
 - Hoia töövoog võimalikult lihtne.
 - Ära loo korraga liiga palju veerge ega välju.
@@ -124,7 +130,7 @@ Näiteks:
 - Kasuta tähtaegu siis, kui tahad töö etapid selgelt eristada.
 - Uuenda tahvlit regulaarselt, mitte alles töö lõpus.
 
-## 8. Kokkuvõte
+## 7. Kokkuvõte
 
 GitHubis saab digiloovtöö korraldamiseks kasutada:
 - **Issues** ülesannete jaoks
