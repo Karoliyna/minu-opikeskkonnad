@@ -46,6 +46,7 @@ Rühm esitab uurimistulemustele tugineva prototüübi, projekti dokumentatsiooni
 - [Kasutusstsenaariumid](./stsenaariumid.md)
 - [Õppeainete õpitulemused ja hindamine](./hindamine-ja-opitulemused.md)
 - [Kahenädalane ajakava](./ajakava-sprindid.md)
+- [Sprindijuhendid samm-sammult](./sprindijuhendid.md)
 - [Kanbani stardiülesanded](./planeeritavad-issued.md)
 - [GitHubi töökorraldus](./githubi-tootamise-juhend.md)
 - [Prototüübi kasutajakatse tööleht](./prototüübi-testimine-ja-tööjaotus.md)
