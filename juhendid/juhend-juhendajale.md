@@ -46,7 +46,7 @@ Enne praktilise lahenduse loomist peaks õpetaja jälgima, kas õpilased on läb
 
 4. Automaatne algseadistus GitHub Actionsi abil
 Digiloovtöö mallis on võimalik kasutada GitHub Actionsi töövoogu, mis loob uues repositooriumis vaikimisi vajalikud alguse issue'd.
-See aitab alustada projekti ühtse tööstruktuuri järgi ja vähendab käsitsi seadistamise vajadust. Töövoog loob alguseks näiteks projekti kirjelduse täitmise ja projektitahvli seadistamisega seotud ülesanded.
+See aitab alustada projekti ühtse tööstruktuuri järgi ja vähendab käsitsi seadistamise vajadust. Töövoog loob kolm stardiülesannet (kasutajauuringu plaan, esimene klikitav prototüüp ja kasutajakatse). Ülejäänud ülesanded sõnastavad õpilased ise. Käivita töövoog ainult uues repositooriumis, kus neid ülesandeid veel ei ole.
 
 5. Kuidas seda kasutada
   - Ava mallist loodud uus repositoorium.
@@ -73,6 +73,7 @@ Seega tasub pärast töövoo käivitamist vaadata üle, millised töövahendid o
 
 **Soovituslik veergude jaotus:**
 - **Plaanis** - ülesanne on loodud, kuid sellega ei ole veel alustatud
+- **Valmis alustamiseks** – ülesanne on läbi mõeldud ja võib liikuda töösse
 - **Töös** - ülesandega tegeletakse aktiivselt (st et ülesanne on valitud praegusesse sprinti)
 - **Tagasisidestamisel** – töö on tehtud või esitatud ülevaatamiseks ning ootab tagasisidet või kinnitamist
 - **Valmis** – ülesanne on lõpetatud ja ei vaja enam täiendavaid tegevusi
@@ -167,10 +168,14 @@ Selleks, et asuda sprintide ajakava koostamise ning planeerimise juurde, on olul
 
 ### Sprindid
 Faili sprintide jaoks leiab [ajakava-sprindid.md](../WIKI/ajakava-sprindid.md#kalendritähtajad)  
-- Teooriaga tutvumine, läbitöötamine ning teoreetilise osa koostamine
-- Persoonade ja stsenaariumite loomine, nende kinnitamine ning Lo-FI prototüübi loomine
-- Hi-Fi prototüübi loomine ja testimine
-- HI-FI valmis prototüübi loomine, ettevalmistus kaitsmiseks, kokkuvõtete tegemine  
+
+Projektis on kuus kahenädalast sprinti.
+1. Käivitamine ja eesmärk (1.–2. nädal)
+1. Kasutajate uurimine ja vajadused (3.–4. nädal)
+1. Persoonad ja stsenaariumid (5.–6. nädal)
+1. Kavandamine ja esimene prototüüp (7.–8. nädal)
+1. Katsetamine ja parandused (9.–10. nädal)
+1. Esitlus ja refleksioon (11.–12. nädal)
 
 **Pärast iga sprinti tuleb õpetajal üle kontrollida:**
 - kas planeeritud issue’d said tehtud
