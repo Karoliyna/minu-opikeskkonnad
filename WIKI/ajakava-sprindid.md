@@ -1,6 +1,6 @@
 # Kahenädalased etapid ja vahe-eesmärgid
 
-Iga etapp kestab ligikaudu kaks nädalat ning lõpeb konkreetse vahetulemuse näitamisega. Leppige siis kokku järgmine samm ja lisage selle jaoks vajalikud ülesanded Kanbani tahvlile. Vaadake allpool [näidiskalendrit](#kalendritähtajad). Õpetaja kohandab kuupäevad kooli ajakava järgi.
+Iga etapp kestab ligikaudu kaks nädalat ning lõpeb konkreetse vahetulemuse näitamisega. Leppige siis kokku järgmine samm ja lisage selle jaoks vajalikud ülesanded Kanbani tahvlile. Sprintide 1–4 sammud leiate [sprindijuhenditest](./sprindijuhendid.md). Vaadake allpool [näidiskalendrit](#kalendritähtajad). Õpetaja kohandab kuupäevad kooli ajakava järgi.
 
 ## Etapp 1 – Käivitamine ja eesmärk (nädalad 1–2)
 
