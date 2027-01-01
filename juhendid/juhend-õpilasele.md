@@ -194,9 +194,9 @@ Teine võimalus on seda teha **Issues** vaates, kus saad kohe luua uue ülesande
 
 Ülesande all on ka võimalik **kommenteerida** issuesid. Näiteks saab seda kasutada üksteisele linkide ja mõtete edastamiseks. Nt teooria osas leiad hea allika, paned sinna alla kommentaaridesse. Või juhendaja kommenteerib teie issue alla, annab juhiseid edasisteks sammudeks või annab tagasisidet tehtud tööle.
 
-**Hea näide:** tee avaleht
+**Halb näide:** tee avaleht
 
-**Halb näide:** tee avaleht (kirjelduses: lisa avalehele nupp “alusta”, mis viib kasutaja järgmisele lehele. Nupp peab olema nähtav ja töötama nii arvutis kui ka telefonis)
+**Hea näide:** tee avaleht (kirjelduses: lisa avalehele nupp “alusta”, mis viib kasutaja järgmisele lehele. Nupp peab olema nähtav ja töötama nii arvutis kui ka telefonis)
 
 
 ### Alamülesanded ehk subissued
@@ -224,6 +224,7 @@ Subissuede loomisega näed all edenemiseprotsenti ja ka seda, mitu subissuet on 
 
 GitHub Projects aitab jälgida, mis on:
 - plaanis
+- valmis alustamiseks
 - töös
 - tagasisidestamisel
 - valmis
@@ -233,6 +234,7 @@ GitHub Projects aitab jälgida, mis on:
 **Projektitahvli veerud tähendavad:**
 
 - **Plaanis** – ülesanne on loodud, kuid sellega ei ole veel alustatud
+- **Valmis alustamiseks** – ülesanne on läbi mõeldud ja võib liikuda töösse
 - **Töös** – ülesandega tegeletakse aktiivselt (st et ülesanne on valitud praegusesse sprinti)
 - **Tagasisidestamisel** – töö on tehtud või esitatud ülevaatamiseks ning ootab tagasisidet või kinnitamist
 - **Valmis** – ülesanne on lõpetatud ja ei vaja enam täiendavaid tegevusi
@@ -244,10 +246,14 @@ Kanban tahvel ehk projects vaade aitab sul visuaalselt aru saada, milliseid üle
 Digiloovtöö tegemisel on kasulik jagada töö väiksemateks tsükliteks ehk sprintideks. Sprindid aitavad koondada tegevusi, mis tuleb teatud ajavahemikus ära teha. Nii saate tegeleda päriselt oluliste tegevustega ning jätta teised tegevused tahaplaanile. Näiteks võivad tööetapid olla: teema ja eesmärgi sõnastamine, digiloovtöö teema kinnitamine, testimine, kaitsmiseks ettevalmistumine jne.
 
 **Sprindid:**
-1. Teooriaga tutvumine, läbitöötamine ning teoreetilise osa koostamine
-1. Persoonad, stsenaariumid ja nende kinnitamine, prototüübi loomine Lo-FI
-1. Hi-Fi prototüübi loomine, lahenduse katsetamine
-1. HI-FI valmis prototüüp, ettevalmistus kaitsmiseks, kokkuvõtete tegemine
+1. Käivitamine ja eesmärk (1.–2. nädal)
+1. Kasutajate uurimine ja vajadused (3.–4. nädal)
+1. Persoonad ja stsenaariumid (5.–6. nädal)
+1. Kavandamine ja esimene prototüüp (7.–8. nädal)
+1. Katsetamine ja parandused (9.–10. nädal)
+1. Esitlus ja refleksioon (11.–12. nädal)
+
+Iga sprindi ülesanded ja vahe-eesmärgid leiad failist [ajakava-sprindid.md](../WIKI/ajakava-sprindid.md).
 
 Iga sprindi vahel on retrospektiiv ja ettevalmistus uueks sprindiks (ülesannete jagamine ja määramine).
 
@@ -339,7 +345,7 @@ Te saate sellega kindlasti hakkama!
 - [ ] Igal ülesandel on määratud tegija (assignee)  
 
 ### Kanban (Projects)
-- [ ] Ülesanded on õigetes veergudes (Plaanis / Töös / Tagasiside / Valmis)  
+- [ ] Ülesanded on õigetes veergudes (Plaanis / Valmis alustamiseks / Töös / Tagasisidestamisel / Valmis)  
 - [ ] Sprindi ülesanded olid “Töös” veerus  
 - [ ] Valmis ülesanded on märgitud “Valmis”  
 
