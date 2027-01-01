@@ -51,7 +51,7 @@ Töö käib **kuue kahenädalase etapi** kaupa. Iga sprindi lõpus näidake vahe
 | 6. Esitlus ja hindamine | 11.–12. nädal | Lõppversioon, esitlus, õpitulemuste tõendid ja rühma refleksioon |
 
 
-Täpsemad juhised ja vahetulemused on [Wikis](./WIKI/README.md). Kavandamisel vaadake ka [kontseptuaalse mudeli näidist](./WIKI/stsenaariumid.md#näidis-kontseptuaalne-mudel).
+Täpsemad juhised ja vahetulemused on [Wikis](./WIKI/README.md). Esimese nelja sprindi sammud leiate [sprindijuhenditest](./WIKI/sprindijuhendid.md). Kavandamisel vaadake ka [kontseptuaalse mudeli näidist](./WIKI/stsenaariumid.md#näidis-kontseptuaalne-mudel).
 
 
 ## Kuidas GitHubis töötada?
