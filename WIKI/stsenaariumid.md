@@ -1,6 +1,6 @@
 # Kasutusstsenaariumid
 
-Stsenaarium kirjeldab kasutaja eesmärki ja samme, mida ta võiks lahendus kasutamisel ette võtta. Kirjutage see oma persoonade ja uuringutulemuste põhjal.
+Stsenaarium kirjeldab kasutaja eesmärki ja samme, mida ta võiks lahenduse kasutamisel ette võtta. Kirjutage see oma persoonade ja uuringutulemuste põhjal.
 
 ## Näidisstsenaarium
 
