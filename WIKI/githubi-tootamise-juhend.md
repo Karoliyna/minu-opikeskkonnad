@@ -15,6 +15,7 @@ Issue on üks väike, arusaadav tööetapp. Hea Issue ütleb, mida teha, miks se
 Kasutage lihtsat töövoogu:
 
 - **Plaanis** – ülesanne on backlogis, kuid tööd pole alustatud.
+- **Valmis alustamiseks** – ülesanne on läbi mõeldud ja võib liikuda töösse.
 - **Töös** – keegi tegeleb ülesandega praegu.
 - **Tagasisidestamisel** – tööversioon ootab rühmakaaslase või õpetaja ülevaatust.
 - **Valmis** – valmiskriteerium on täidetud ja tulemus dokumenteeritud.
